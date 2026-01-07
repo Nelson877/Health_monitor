@@ -1,0 +1,17 @@
+{
+  "name": "health-monitor",
+  "version": "1.0.0",
+  "description": "Simple health check service monitoring multiple endpoints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["health", "monitoring", "metrics"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
